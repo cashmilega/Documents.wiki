@@ -62,7 +62,7 @@ option2 : Someone else—I need to enter their information
 Next: Your Website Profile [button]
 
 
-If you have any questions about the application, please contact us.
+
 
 
 
