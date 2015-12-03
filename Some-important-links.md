@@ -67,4 +67,7 @@ Next: Your Website Profile [button]
 
 
 
+## Success Stories
+
+* http://www.problogger.net/archives/2009/08/19/amazon-associates-tips/
 
