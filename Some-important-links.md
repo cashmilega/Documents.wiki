@@ -53,8 +53,10 @@ Phone Number .............
 
 
 Who is the main contact for this account?
- option1 : The payee listed above
- option2 : Someone else—I need to enter their information
+ 
+option1 : The payee listed above
+ 
+option2 : Someone else—I need to enter their information
 
 
 Next: Your Website Profile [button]
