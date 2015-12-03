@@ -70,4 +70,5 @@ Next: Your Website Profile [button]
 ## Success Stories
 
 * http://www.problogger.net/archives/2009/08/19/amazon-associates-tips/
+* http://www.businesstoday.in/magazine/cover-story/business-today-coolest-start-ups-2015-mysmartprice-strategy/story/219959.html
 
