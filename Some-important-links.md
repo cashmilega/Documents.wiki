@@ -8,7 +8,8 @@ conclusion so far
 
 
 
-For Affiliate Registeration
+2 ### For Affiliate Registeration
+
 http://www.shoutmeloud.com/how-to-make-money-with-amazon-affiliate-program.html
 
 Need to explore 
