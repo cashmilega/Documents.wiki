@@ -17,3 +17,42 @@ Need to explore
 
 
 need to check diff b/w **Amazon Associates** vs **Amazon Affiliate** or its one and same thing
+
+
+
+1 Your Account Information	2Your Website Profile	3Start Using Associates Central
+
+Page One
+
+## Your Account Information 
+* All fields required unless otherwise noted
+
+Info required to register 
+
+To whom should we issue payment?
+Payee Name ..................
+
+Enter the name exactly as it should appear on the cheque. If the cheque is to be mailed to an individual other than the Payee, enter the name of the recipient in "Address 1" below.
+Address Line 1 ............
+Address Line 2 ............
+Address Line 3 ............
+City  ......................
+State, Province or Region ..........
+Pincode ..............
+Country   India
+[ Only Indian Residents are eligible to participate in the Associates Program ]
+Phone Number .............
+
+Who is the main contact for this account?
+ option1 : The payee listed above
+ option2 : Someone else—I need to enter their information
+
+
+Next: Your Website Profile [button]
+
+If you have any questions about the application, please contact us.
+
+
+
+
+
