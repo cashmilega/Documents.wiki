@@ -10,3 +10,9 @@ Subhash : Company Name Suggestion
 9.EarnCashBack.com
 
 Sub Title : "Make you purchase more Smarter/Cheaper"
+
+Name Finalized:
+
+SmartCashBack.com
+CashBackGuru.com
+ 
