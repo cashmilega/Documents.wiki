@@ -18,11 +18,16 @@ Subhash : Company Name Suggestion
 9.EarnCashBack.com
 
 
+
 Sub Title : "Make you purchase more Smarter/Cheaper"
-
 Name Finalized:
-
 SmartCashBack.com
-
 CashBackGuru.com
  
+//New List of the name to discuss as above domain names are already exist
+
+eCashBackGuru.com
+eCashBackDeals.com
+ShopForCashBack.com
+StoreCashBack.com
+CashMilega.com
